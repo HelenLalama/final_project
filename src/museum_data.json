@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "name": "Helen",
+      "role": "guide",
+      "password": "T01246196"
+    },
+    {
+      "name": "Jayde",
+      "role": "guide",
+      "password": "T01267393"
+    },
+    {
+      "name": "Makeyla",
+      "role": "guide",
+      "password": "T01254912"
+    },
+    {
+      "name": "Angelica",
+      "role": "guide",
+      "password": "T01257291"
+    },
+    {
+      "name": "Hannah",
+      "role": "guide",
+      "password": "T01258430"
+    },
+    {
+      "name": "Kelly",
+      "role": "admin",
+      "password": "admin123"
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": 1,
+      "name": "Native Bees: The Unsung Heroes of the Beehive State explores the importance of our local pollinators, showcases bees of all shapes and sizes, and highlights research done by SUU faculty, staff, and students.",
+      "active": true
+    },
+    {
+      "exhibitId": 2,
+      "name": "Mammoth Tour: Learn more about the mammoths of Utah in honor of the first season of the Utah Mammoth, Utah's first NHL team! We are one of 10 museums and sites statewide participating in the Mammoth Tour of Utah. Come in to get a checklist of all locations.",
+      "active": true
+    },
+    {
+      "exhibitId": 3,
+      "name": "Archaeology: Traces of the Past showcases tools, pottery, and everyday objects used by Indigenous peoples of the region. The exhibit highlights how these artifacts reflect daily life, craftsmanship, and adaptation to the environment in the American Southwest.",
+      "active": true
+    },
+    {
+      "exhibitId": 4,
+      "name": "Minerals: Earth\u2019s Building Blocks showcases a variety of minerals that highlight the diversity, color, and structure of Earth\u2019s materials. The exhibit introduces common and unique mineral specimens used to study geology and natural processes.",
+      "active": true
+    },
+    {
+      "exhibitId": 5,
+      "name": "Taxidermy: Wildlife of North America showcases preserved animals primarily from Southern Utah and the greater North American region. The exhibit highlights physical features, habitats, and adaptations used for education and scientific study.",
+      "active": true
+    }
+  ],
+  "tours": [
+    {
+      "tourId": 1,
+      "exhibitId": 4,
+      "guideName": "Helen",
+      "dateTime": "2025-11-02",
+      "capacity": 6,
+      "notes": []
+    },
+    {
+      "tourId": 2,
+      "exhibitId": 1,
+      "guideName": "Helen",
+      "dateTime": "2026-01-08",
+      "capacity": 2,
+      "notes": []
+    }
+  ],
+  "bookings": [
+    {
+      "bookingId": 1,
+      "visitorName": "Carolina",
+      "tourId": 1,
+      "status": "cancelled"
+    },
+    {
+      "bookingId": 2,
+      "visitorName": "Carolina",
+      "tourId": 1,
+      "status": "reserved"
+    }
+  ],
+  "nextIds": {
+    "exhibit": 6,
+    "tour": 3,
+    "booking": 3
+  }
+}
